@@ -1,0 +1,218 @@
+*,
+*::after,
+*::before {
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    line-height: 1.4;
+    font-size: 14px;
+}
+
+.topbar {
+    height: 100px;
+    background-color: var(--color-primario);
+    padding: 0 30px 0 30px;
+    display: flex;
+    gap: 0px;
+    list-style: none;
+    padding: 0;
+    align-items:center;
+    
+ 
+}
+
+.search {
+    margin-left: auto;
+    vertical-align: middle;
+    align-items: center;
+    display: flex;
+ 
+    
+    
+    .search__label {
+        color: var(--color-texto-invertido);
+        font-weight: 700;
+        font-size: 16px;
+        margin-right: 10px;
+    }
+
+    .search__input {
+        width: 390px;
+        height: 40px;
+        border: transparent;
+        padding: 0 12px 0 12px;
+        border-top-left-radius: 2px;
+        border-bottom-left-radius: 2px;
+    }
+
+    .search__btn {
+        height: 40px;
+        width: 40px;
+        border: transparent;
+        background-color: var(--color-accion);
+        display: inline-block;
+        border-top-right-radius: 2px;
+        border-bottom-right-radius: 2px ;
+        
+    }
+
+    .search__btn:hover {
+        background-color: var(--color-accion-hover);
+
+    }
+}
+
+.account {
+   margin-left: 28px;
+   display: flex;
+   align-items:center;
+ 
+
+    .account__list {
+        color: var(--color-texto-invertido);
+        font-weight: 700;
+        list-style: none;
+        text-align: center;
+        margin-left: 28px;
+        justify-content: center;
+        display: flex;
+
+        .account__link {
+            flex-direction: column;
+            display: flex;
+            margin-right: 28px;
+            align-items: center;
+        }
+
+    }
+    
+    
+    .account__list:hover {
+
+            text-decoration: underline;
+            
+
+        }
+}
+
+.mainnav {
+    
+    background-color: var(--color-fondo-menu);
+    
+   
+
+    .mainnav__list {
+        display: flex;
+        height: 48px;
+        gap: 40px;
+        align-items: center;
+        margin-top: 0%;
+        justify-content: auto;
+        list-style: none;
+    }
+
+    .mainnav__item a {
+        display: flex;
+        align-items: center;
+        text-decoration: none;
+        color: var(--color-texto-menu);
+    }
+
+    .mainnav__item:hover  a{
+        
+        text-decoration: underline;
+        
+    }
+
+}
+
+.login {
+    background-color: var(--color-fondo);
+    padding: 30px 38px;
+    display: flex;
+    position: relative;
+    flex-direction: column;
+    
+    
+    .login__title {
+        font-size: 16px;
+        font-weight: 700;
+        margin-bottom: 24px;
+        }
+
+    .login__close {
+       position: absolute;
+       top: 34px;
+       right: 34px;
+       width: 40px;
+       height: 40px;
+       border: none;
+       background-color: var(--color-fondo);
+    }
+
+    .login__form {
+        display: flex;
+        align-items: flex-end;
+        gap: 24px;        
+    }
+
+    .login__links {
+        display: flex;
+        justify-content: flex-start;
+        gap: 14px;
+        margin-top: 32px;
+        margin-bottom: 0;
+        
+    }
+    
+    .login__link {
+        color: var(--color-texto-secundario);
+        font-size: 12px;
+    }
+
+    .login__btn {
+        width: 160px;
+        height: 40px;
+        font-weight: 700;
+    }
+
+}
+
+.field {
+            display: flex;
+            flex-direction: column;
+
+            .field__label {
+                font-size: 12px;
+                font-weight: 700;
+                margin-bottom: 8px;
+            }
+
+            .field__input {
+                width: 280px;
+                height: 38px;
+                padding: 0 10px;
+                border: 1px solid var(--color-borde-campo);
+                border-radius: 3px;
+                color: var(--color-texto);
+            }
+
+        }
+        
+.btn {
+    border: none;
+    border-radius: 2px;
+    background-color: var(--color-accion);
+    color: var(--color-texto-invertido);
+    font-size: 16px;
+    padding:10px;
+    text-wrap: none;
+
+    
+
+}
+

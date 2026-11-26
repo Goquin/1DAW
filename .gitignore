@@ -1,0 +1,12 @@
+# Libro del Itinerario (95 MB, con derechos de autor): se queda solo en local
+Itinerario para la Empleabilidad/802538521-*.pdf
+
+# Compilados y estado local de IntelliJ
+out/
+*.class
+.idea/workspace.xml
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store

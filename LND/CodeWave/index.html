@@ -1,0 +1,506 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Taller de diseño web de CodeWave:
+          cursos de HTML, CSS y JavaScript, temario,
+          horario, recursos e inscripcion online."
+    />
+    <title>CodeWave | Taller de diseño web 2026</title>
+    <link rel="icon" href="source/img/logo-codewave.svg" type="image/sgv+xml" />
+    <link rel="stylesheet" href="css/estilos.css" />
+  </head>
+  <body>
+    <header id="arriba">
+      <img
+        src="source/img/logo-codewave.png"
+        alt="Logo de la página"
+        width="64"
+        height="64"
+      />
+      <h1>CodeWave</h1>
+      <p>Aprende desarollo web creando proyectos reales.</p>
+
+      <nav aria-label="Navegación principal">
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#cursos">Cursos</a></li>
+          <li><a href="#video">Video</a></li>
+          <li><a href="#temario">Temario</a></li>
+          <li><a href="#horario">Horario</a></li>
+          <li><a href="#opiniones">Opiniones</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#recursos">Recursos</a></li>
+          <li><a href="#inscripcion">Inscripcion</a></li>
+          <li><a href="#ubicacion">Ubicacion</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="inicio">
+        <h2>Taller de diseño web 2026</h2>
+        <p>
+          Durante <strong>cuatro semanas</strong> construiras una web completa:
+          primero su <em>estructura</em> con HTML, despues su aspecto con CSS y,
+          por ultimo, su comportamiento con JavaScript.
+        </p>
+        <figure>
+          <picture>
+            <source media="(max-width: 600px)"
+                    srcset="source/img/hero-movil.webp 800w" sizes="100vw">
+            <img src="source/img/hero-taller-800.webp"
+                 srcset="source/img/hero-taller-800.webp 800w,
+                         source/img/hero-taller-1600.webp 1600w"
+                 sizes="(max-width: 1200px) 100vw, 1100px"
+                 alt="Ventana de navegador con el boceto de una pagina web"
+                 width="800" height="450">  
+          </picture>
+          <figcaption>Asi se organiza una página: cada bloque 
+            con la etiqueta que describe su funcion</figcaption>
+        </figure>
+        <p><a href="#inscripcion"> Reserva tu plaza en el taller.</a></p>
+      </section>
+
+      <section id="cursos">
+        <h2>Cursos del taller</h2>
+        
+        <div class="rejilla-cursos">
+          <article class="tarjeta" id="curso-html" data-nivel="inicial" >
+            <h3>HTML semántico</h3>
+              <img
+                src="source/img/curso-html.webp"
+                alt="Árbol de un documento HTML: html se divide 
+                     en head y body, y body en header, main y footer"
+                width="480"
+                height="300"
+              />
+              <p>
+                 Organiza el contenido con las etiquetas que describen su funcion
+              </p>
+            <ul>
+              <li>Estructura del documento</li>
+              <li>Listas, tablas y formularios</li>
+              <li>Enlaces e imagenes accesibles</li>
+            </ul>
+            <p><a href="#temario">Ver el temario completo</a></p>
+          </article>
+
+          <article class="tarjeta" id="curso-css" data-nivel="inicial">
+            <h3>CSS</h3>
+            <img
+              src="source/img/curso-css.webp"
+              alt="Diagrama tipo box, content se encuentra dentro
+                            de padding, que esta dentro de border, dentro de margin"
+              width="480"
+              height="300"
+            />
+            <p>Diseña tu pagina web de la manera adecuada</p>
+            <ul>
+              <li>Modelo de caja</li>
+              <li>Selectores, Cascada y Especifidad</li>
+              <li>Diseño Adaptable</li>
+            </ul>
+            <p><a href="#temario">Ver el temario completo</a></p>
+          </article>
+
+          <article class="tarjeta" id="curso-js" data-nivel="intermedio">
+            <h3>JavaScript y DOM
+              <span class="etiqueta">Nuevo</span></h3>
+              <img
+                src="source/img/curso-js.webp"
+                alt="Diagrama de nodos, las lineas que conectan ilustran el camino que recorre
+                    un evento.El click muestra como se dispara un evento"
+                width="480"
+                height="300"
+              />
+              <p>Crea interacciones de la manera adecuada con Java Script</p>
+              <ul>
+                <li>Fundamentos del lenguage</li>
+                <li>Manipulacion del DOM y Gestion de eventos</li>
+                <li>Programcion Asincrona</li>
+              </ul>
+              <p><a href="#temario">Ver el temario completo</a></p>
+          </article>
+        </div>
+      </section>
+
+      <section id="video">
+        <h2>El taller en 24 segundos</h2>
+
+        <video controls preload="metadata" width="640" height="360"
+               poster="source/video/poster-taller.webp">
+          <source src="source/video/presentacion-taller.webm" type="video/webm">
+          <source src="source/video/presentacion-taller.mp4" type="video/mp4">
+          <track src="source/video/subtitulos-es.vtt" kind="captions"
+                 srclang="es" label="español" default>
+          <track src="source/video/subtitulos-en.vtt" kind="captions"
+                 srclang="en" label="English">
+          <p>Tu navegador no puede reproducir el video. 
+            <a href="source/video/presentacion-taller.mp4">Descargalo en MP4 (0,7MB)</a>.
+          </p>
+        </video>
+        <figure>
+          <audio controls preload="none">
+            <source src="source/audio/sintonia-codewave.ogg"
+                    type="audio/ogg">
+            <source src="source/audio/sintonia-codewave.mp3"
+                    type="audio/mpeg">
+            <a href="source/audio/sintonia-codewave.mp3">Descargar la sintonia (MP)</a>
+          </audio>
+        </figure>
+      </section>
+
+      <section id="temario">
+        <h2>Temario</h2>
+        <ol>
+          <li>
+            Estructura HTML
+            <ul>
+              <li>Head, body y metadatos</li>
+              <li>Etiquetas semánticas</li>
+            </ul>
+          </li>
+          <li>
+            Contenido HTML
+            <ul>
+              <li>Listas y tablas</li>
+              <li>Formularios</li>
+            </ul>
+          </li>
+          <li>Estilos con CSS</li>
+          <li>Interaccion con JavaScript</li>
+        </ol>
+        
+        <aside class="dato-curioso">
+          <h3>¿Sabias que...?</h3>
+          <p>La primera pagina web de la historia se publico en
+            <time data-time="1991">1991</time> en el 
+            <abbr title="Organizacion Europe para la Investigacion Nuclear">CERN</abbr>
+            y todavia se puede visitar:
+            <a href="http://info.cern.ch/hypertext/WWW/TheProject.html"
+               target="_blank" rel="noopener noreferrer">la primera pagian web (se abre en pestaña nueva)</a>.
+          </p>
+        </aside>
+
+        <h3>Glosario rápido</h3>
+        <dl>
+          <dt>Etiqueta</dt>
+          <dd>
+            Marca que indica el tipo de contenido, como &lt;p&gt; o &lt;nav&gt;.
+          </dd>
+          <dd>Información extra de una etiqueta, como href, src o alt</dd>
+          <dd>Elegir la etiqueta por el significado...</dd>
+        </dl>
+      </section>
+
+      <section id="horario">
+        <h2>Horario</h2>
+
+        <table>
+          <caption>
+            Horario del taller · octubre de 2026
+          </caption>
+          <thead>
+            <tr>
+              <th scope="col">Semana</th>
+              <th scope="col">Dia</th>
+              <th scope="col">Horario</th>
+              <th scope="col">Contenido</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row" rowspan="2">1</th>
+              <td><time datetime="2026-10-06">Martes 6</time></td>
+              <td>16:00-19:00</td>
+              <td>Estructura HTML</td>
+            </tr>
+            <tr>
+              <td><time datetime="2026-10-08">Jueves 8</time></td>
+              <td>16:00-19:00</td>
+              <td>Listas,tablas y formularios</td>
+            </tr>
+            <tr>
+              <th scope="row" rowspan="1">2</th>
+              <td><time datetime="2026-10-13">Martes 13</time></td>
+              <td>16:00-19:00</td>
+              <td>CSS y diseño adaptable</td>
+            </tr>
+            <tr>
+              <th scope="row" rowspan="1">3</th>
+              <td><time datetime="2026-10-22">Jueves 22</time></td>
+              <td>16:00-19:00</td>
+              <td>JavaScript y DOM</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <th scope="row" colspan="3">Duración total</th>
+              <td>12 horas</td>
+            </tr>
+          </tfoot>
+        </table>
+      </section>
+
+      <section id="opiniones">
+        <h2>Opiniones</h2>
+        <p>Lo que mas repite el alumnado de otras ediciones
+          <q>por fin entiendo para que sirve cada etiqueta</q>.
+        </p>
+
+        <figure class="opinion">
+          <blockquote>
+            <p>Llegue sin saber nada y salí con mi primera web publicada.
+              Lo mejor fue validar el código y ver cero errores.
+            </p>
+          </blockquote>
+          <figcaption>Ana R., alumna de la edición 2025</figcaption>
+        </figure>
+
+        <figure class="opinion">
+          <blockquote>
+            <p>Los formularios me parecian imposibles. Ahora se 
+              por que cada campo necesita su label y su name.
+            </p>
+          </blockquote>
+          <figcaption>Marcos D., alumno de la edición 2025</figcaption>
+        </figure>
+
+        <figure class="opinion">
+          <blockquote lang="en">
+            <p>The power of the Web is in its universality. Access by everyone 
+              regardless of sisability is an essential aspect.
+            </p>
+          </blockquote>
+          <figcaption>Tim Berners-Lee, creador de la Web
+            (<time datetime="1997">1997</time>)
+          </figcaption>
+        </figure>
+      </section>
+
+      <section id="faq">
+        <h2>Pregntas frecuentes</h2>
+
+        <details open>
+          <summary>¿Necesito saber programar?</summary>
+          <p>No.Empezamos desde cero con <abbr title="hypertext Markup Language">HTML</abbr>.</p>
+        </details>
+
+        <details>
+          <summary>¿Que programas tengo que instalar?</summary>
+          <p>Un navegador actualizado y un editor de código como Visual Studio Code.
+            Guarda con <kbd>Ctrl</kbd> + <kbd>S</kbd> y recarga el navegador con <kbd>F5</kbd>.
+          </p>
+        </details>
+
+        <details>
+          <summary>¿Como empieza cualquier pagina web?</summary>
+          <p>Siempre con estas dos lineas:</p>
+          <pre><code>&lt;!doctype html&gt;&lt;html lang="es"&gt;</code></pre>
+        </details>
+
+        <details>
+          <summary>¿Cuánto cuesta y hay certificado?</summary>
+          <p>Precio : <del>40 €</del> <ins>gratuito para alumnado de FP</ins>
+            . Hay un certificado con un mínimo del <mark>80% de asistencia</mark>. 
+          </p>
+          <p><small>Plazas limitadas. Se asignan por orden de inscripcion.</small></p>
+        </details>
+      </section>
+
+      <section id="recursos">
+        <h2>Recursos de diseño web</h2>
+         <figure>
+          <img src="source/img/recursos-diseno.webp"
+            alt="Tablero de inspiracion con una pareta de colores,..."
+            width="800" height="450" loading="lazy">
+          <figcaption>Un tablero de inspiracion reúne colores,
+            tipografías y componentes antes de diseñar.
+          </figcaption>
+         </figure>
+          
+        <p>Webs para aprender e inspirarse. Se abren en una pestaña nueva.</p>
+
+        <h3>Inspiracion</h3>
+        <ul>
+          <li>
+            <a
+              href="https://www.awwwards.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Awwarads: webs premiadas por su diseño</a
+            >
+          </li>
+          <li>
+            <a
+              href="https://csszengarden.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              CSS Zen Garden: un mismo HTML, cientos de diseños</a
+            >
+          </li>
+          <li>
+            <a
+              href="https://www.aprendejavascript.dev/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Aprende JavaScript: lugar para aprender desde creando JavaScript y
+              poder practicar</a
+            >
+          </li>
+        </ul>
+
+        <h3>Lectura recomendada</h3>
+        <p><cite>HTML and CSS: Desing and build Websites</cite>
+        de Jon Duckett: un libro muy visual para emepezar.</p>
+      </section>
+      <section id="inscripcion">
+        <h2>Inscripción</h2>
+        <p>Los campos marcados con * son obligatorios.</p>
+
+        <form action="gracias.html" method="get">
+          <fieldset>
+            <legend>Datos personales</legend>
+
+            <label for="nombre">Nombre y apellidos *</label>
+            <input
+              type="text"
+              id="nombre"
+              name="nombre"
+              autocomplete="name"
+              required
+            />
+
+            <label for="email">Correo electronico*</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              autocomplete="email"
+              required
+            />
+
+            <label for="telefono">Teléfono</label>
+            <input
+              type="tel"
+              id="telefono"
+              name="telefono"
+              pattern="[0-9]{9}"
+              placeholder="928706208"
+            />
+
+            <label for="ciclo">Ciclo que estudias</label>
+            <input type="text" id="ciclo" name="ciclo" list="lista-ciclos">
+            <datalist id="lista-ciclos">
+              <option value="DAW"></option>
+              <option value="DAM"></option>
+              <option value="ASIR"></option>
+              <option value="SMR"></option>
+            </datalist>
+          </fieldset>
+          <fieldset>
+            <legend>Curso y Modalidad</legend>
+            <label for="curso">Curso*</label>
+            <select id="curso" name="curso" required>
+              <option value="">Elige un curso</option>
+              <optgroup label="Diseño de la pagina">
+                <option value="html">HTML sémantico</option>
+                <option value="css">CSS moderno</option>
+              </optgroup>
+              <optgroup label="Programación">
+                <option value="js">JavaScript y DOM</option>
+              </optgroup>
+            </select>
+            <fieldset>
+              <legend>Modalidad *</legend>
+              <input
+                type="radio"
+                id="presencial"
+                name="modalidad"
+                value="presencial"
+                required
+              />
+              <label for="presencial">Presencial</label>
+              <input type="radio" id="online" name="modalidad" value="online" />
+              <label for="online">Online</label>
+            </fieldset>
+            <fieldset>
+              <input
+                type="checkbox"
+                id="int-diseno"
+                name="intereses"
+                value="diseno"
+              />
+              <label for="int-diseno">Diseño visual</label>
+
+              <input
+                type="checkbox"
+                id="int-accesibilidad"
+                name="intereses"
+                value="accesibilidad"
+              />
+              <label for="int-accesibilidad">Accesibilidad</label>
+
+              <input
+                type="checkbox"
+                id="int-rendimiento"
+                name="intereses"
+                value="rendimiento"
+              />
+              <label for="int-rendimiento">Rendimiento</label>
+            </fieldset>
+
+            <label for="comentarios">Comentarios</label>
+            <textarea
+              id="comentarios"
+              name="comentarios"
+              rows="4"
+              maxlength="300"
+            ></textarea>
+            <p>
+              <input
+                type="checkbox"
+                id="privacidad"
+                name="privacidad"
+                required
+              />
+              <label for="privacidad">Acepto la política de privacidad *</label>
+            </p>
+            <p>
+              <button type="submit">Enviar inscripción</button>
+              <button type="reset">Borrar formulario</button>
+            </p>
+          </fieldset>
+        </form>
+      </section>
+
+      <section id="ubicacion">
+        <h2>Dónde estamos</h2>
+        <p>Aula de 80 m<sup>2</sup> con 20 puestos de trabajo en Las 
+        Palmas de Gran Canaria.</p>
+        <iframe src="https://www.openstreetmap.org/export/embed.html?bbox=-15.4500%2C28.1100%2C-15.4100%2C28.1400&amp;layer=mapnik&amp;marker=28.1248%2C-15.4300"
+                title="Mapa de Las Palmas de Gran Canaria con la ubicacion del taller"
+                width="800" height="400" loading="lazy"></iframe>
+        <p><a href="https://www.openstreetmap.org/?mlat=28.1248%E2%80%A6#map=6/40.01/-2.49"
+              target="_blank" rel="noopener noreferrer">Ver el mapa mas grnade en openstreetmap
+            (se abre en pestaña nueva)</a></p>
+      </section>
+    </main>
+    <footer>
+      <address>
+        CodeWave · Las Palmas de Gran Canaria<br>
+        <a href="mailto:hola@codewave.es">hola@codewave.es</a>·
+        <a href="tel:+34928000000">928000000</a>
+      </address>
+      <p><small>© 2026 CodeWave · Proyecto didáctico de LMSGI · 1.º DAW</small></p>
+      <p><a href="#arriba">Volver arriba</a></p>
+    </footer>
+  </body>
+</html>
