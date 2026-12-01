@@ -4,7 +4,11 @@ Itinerario para la Empleabilidad/802538521-*.pdf
 # Compilados y estado local de IntelliJ
 out/
 *.class
-.idea/workspace.xml
+**/.idea/workspace.xml
+
+# Copias automaticas de draw.io
+*.drawio.bkp
+.$*.drawio*
 
 # Sistema
 Thumbs.db
