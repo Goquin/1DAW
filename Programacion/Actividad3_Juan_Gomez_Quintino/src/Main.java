@@ -34,7 +34,6 @@ public class Main {
 
         do {
             System.out.print("¿Qué ficha deseas ser, " + jugador1 + "(x/o)?");
-
             if (sc.hasNext()) {
                 fichaJugador1=sc.next().charAt(0);
                 if (fichaJugador1 == 'x' || fichaJugador1 == 'o' ) {
@@ -53,14 +52,13 @@ public class Main {
 
             }else {
                 System.out.print("No has seleccionado una ficha.");
+                sc.nextLine();
             }
-            sc.nextLine();
-
         }while(true);
 
         //Sorteo para ver quien empieza, junto con animacion para informarlo//
 
-        int sorteo = (int) (Math.random()*3);
+        int sorteo = (int) (Math.random()*2) + 1 ;
 
         System.out.print("\nDecididiendo quien empieza");
         for (int i = 0; i < 5 ; i++) {
@@ -68,55 +66,22 @@ public class Main {
             Thread.sleep(1000);
 
         }
-
         if (sorteo == 1) {
             System.out.print("\nEmpiezan las " + fichaJugador1);
-            while (!ganador){
-                for (int j = 0; j<9 ; j++) {
-                    if (j%2 == 0) {
+            while (!ganador) {
+                for (int j = 0; j < 9; j++) {
+                    if (j % 2 == 0) {
                         do {
                             System.out.print("\nTurno de " + jugador1 + ". ¿Que casilla quieres marcar? (fc) : ");
                             if (sc.hasNextInt()) {
-                                posicion= sc.nextInt();
-                                if (posicion == 11 || posicion == 12 || posicion == 13 || posicion == 21 || posicion == 22 || posicion == 23 || posicion == 31 || posicion == 32 || posicion == 33 ) {
+                                posicion = sc.nextInt();
+                                if (posicion == 11 || posicion == 12 || posicion == 13 || posicion == 21 || posicion == 22 || posicion == 23 || posicion == 31 || posicion == 32 || posicion == 33) {
 
-                                   fila = posicion/10 - 1;
-                                   columna = posicion%10 - 1;
-
-                                   if (tablero[fila][columna] == ' ') {
-                                       tablero[fila][columna] = fichaJugador1;
-                                       break;
-                                   } else {
-                                       System.out.println("Error, esa casilla ya esta marcada.");
-                                   }
-
-                                } else {
-                                    System.out.println("Combinacion no valida, error.");
-                                }
-                            }else {
-                                System.out.println("Error.Introduzca numeros validos.");
-                            }
-                        }while (true);
-
-                        System.out.print("   " + tablero[0][0] + "   |   " + tablero[0][1] + "   |   " + tablero[0][2] + "   ");
-                        System.out.println("\n-------|-------|-------");
-                        System.out.println("   " + tablero[1][0] + "   |   " + tablero[1][1] + "   |   " + tablero[1][2] + "   ");
-                        System.out.println("-------|-------|-------");
-                        System.out.println("   " + tablero[2][0] + "   |   " + tablero[2][1] + "   |   " + tablero[2][2] + "   ");
-
-                    } else {
-                        do {//Validacion y solicitud de la casilla que se quiere pedir//
-                            System.out.print("\nTurno de " + jugador2 + ". ¿Que casilla quieres marcar? (fc) : ");
-                            if (sc.hasNextInt()) {
-                                posicion= sc.nextInt();
-                                if (posicion == 11 || posicion == 12 || posicion == 13 || posicion == 21 || posicion == 22 || posicion == 23 || posicion == 31 || posicion == 32 || posicion == 33 ) {
-
-                                    String texto = String.valueOf(posicion);
-                                    fila = posicion/10 - 1;
-                                    columna = posicion%10 - 1;
+                                    fila = posicion / 10 - 1;
+                                    columna = posicion % 10 - 1;
 
                                     if (tablero[fila][columna] == ' ') {
-                                        tablero[fila][columna] = fichaJugador2;
+                                        tablero[fila][columna] = fichaJugador1;
                                         break;
                                     } else {
                                         System.out.println("Error, esa casilla ya esta marcada.");
@@ -125,43 +90,64 @@ public class Main {
                                 } else {
                                     System.out.println("Combinacion no valida, error.");
                                 }
-                            }else {
+                            } else {
                                 System.out.println("Error.Introduzca numeros validos.");
+                                sc.next();
                             }
-                        }while (true);
 
-                        //Print del tablero que se va actualizando//
+                        } while (true);
 
-                        System.out.print("   " + tablero[0][0] + "   |   " + tablero[0][1] + "   |   " + tablero[0][2] + "   ");
-                        System.out.println("\n-------|-------|-------");
-                        System.out.println("   " + tablero[1][0] + "   |   " + tablero[1][1] + "   |   " + tablero[1][2] + "   ");
-                        System.out.println("-------|-------|-------");
-                        System.out.println("   " + tablero[2][0] + "   |   " + tablero[2][1] + "   |   " + tablero[2][2] + "   ");
+                        imprimirTablero(tablero);
 
+                    } else {
+                        do {
+                            System.out.print("\nTurno de " + jugador2 + ". ¿Que casilla quieres marcar? (fc) : ");
+                            if (sc.hasNextInt()) {
+                                posicion = sc.nextInt();
+                                if (posicion == 11 || posicion == 12 || posicion == 13 || posicion == 21 || posicion == 22 || posicion == 23 || posicion == 31 || posicion == 32 || posicion == 33) {
+                                    String texto = String.valueOf(posicion);
+                                    fila = posicion / 10 - 1;
+                                    columna = posicion % 10 - 1;
+                                    if (tablero[fila][columna] == ' ') {
+                                        tablero[fila][columna] = fichaJugador2;
+                                        break;
+                                    } else {
+                                        System.out.println("Error, esa casilla ya esta marcada.");
+                                    }
+                                } else {
+                                    System.out.println("Combinacion no valida, error.");
+                                }
+                            } else {
+                                System.out.println("Error.Introduzca numeros validos.");
+                                sc.next();
+                            }
+                        } while (true);
+                        imprimirTablero(tablero);
                     }
-
-                    //Checkeo de la victoria//
-
-                    if ((tablero[0][0] == 'x' && tablero[0][1] == 'x' && tablero[0][2] == 'x') || (tablero[1][0] == 'x' && tablero[1][1] == 'x' && tablero[1][2] == 'x') || (tablero[2][0] == 'x' && tablero[2][1] == 'x' && tablero[2][2] == 'x') ||
-                            (tablero[0][0] == 'x' && tablero[1][0] == 'x' && tablero[2][0] == 'x') || (tablero[0][1] == 'x' && tablero[1][1] == 'x' && tablero[2][1] == 'x') || (tablero[0][2] == 'x' && tablero[1][2] == 'x' && tablero[2][2] == 'x') ||
-                            (tablero[0][0] == 'x' && tablero[1][1] == 'x' && tablero[2][2] == 'x') || (tablero[0][2] == 'x' && tablero[1][1] == 'x' && tablero[2][0] == 'x')) {
-
+                    if (haGanado(tablero, fichaJugador1)) {
                         ganador = true;
-                        System.out.print("Felicidades, " + jugador1 + " , has ganado.");
+                        System.out.println("\n¡Felicidades, " + jugador1 + "! Has ganado con las " + fichaJugador1 + ".");
                         break;
-
                     }
-
-                    if ((tablero[0][0] == 'o' && tablero[0][1] == 'o' && tablero[0][2] == 'o') || (tablero[1][0] == 'o' && tablero[1][1] == 'o' && tablero[1][2] == 'o') || (tablero[2][0] == 'o' && tablero[2][1] == 'o' && tablero[2][2] == 'o') ||
-                            (tablero[0][0] == 'o' && tablero[1][0] == 'o' && tablero[2][0] == 'o') || (tablero[0][1] == 'o' && tablero[1][1] == 'o' && tablero[2][1] == 'o') || (tablero[0][2] == 'o' && tablero[1][2] == 'o' && tablero[2][2] == 'o') ||
-                            (tablero[0][0] == 'o' && tablero[1][1] == 'o' && tablero[2][2] == 'o') || (tablero[0][2] == 'o' && tablero[1][1] == 'o' && tablero[2][0] == 'o')) {
-
+                    if (haGanado(tablero, fichaJugador2)) {
                         ganador = true;
-                        System.out.print("Felicidades, " + jugador2 + " , has ganado.");
+                        System.out.println("\n¡Felicidades, " + jugador2 + "! Has ganado con las " + fichaJugador2 + ".");
                         break;
+                    }
+                }
+
+                tablero = new char[][]{
+                        {' ', ' ', ' '},
+                        {' ', ' ', ' '},
+                        {' ', ' ', ' '}
+                };
+                if (!ganador) {
+                    System.out.print("Nadie ha ganado, empezando de nuevo.");
+                    for (int i = 0; i < 5; i++) {
+                        System.out.print("...");
+                        Thread.sleep(1000);
 
                     }
-
                 }
             }
         } else {
@@ -175,7 +161,6 @@ public class Main {
                                 posicion = sc.nextInt();
                                 if (posicion == 11 || posicion == 12 || posicion == 13 || posicion == 21 || posicion == 22 || posicion == 23 || posicion == 31 || posicion == 32 || posicion == 33) {
 
-                                    String texto = String.valueOf(posicion);
                                     fila = posicion/10 - 1;
                                     columna = posicion%10 - 1;
 
@@ -190,16 +175,11 @@ public class Main {
                                     System.out.println("Combinacion no valida, error.");
                                 }
                             } else {
-                                System.out.println("Error.Introduzca numeros validos.");
+                                System.out.println("Error.Introduzca numeros validos.");sc.next();
                             }
                         } while (true);
 
-                        System.out.print("   " + tablero[0][0] + "   |   " + tablero[0][1] + "   |   " + tablero[0][2] + "   ");
-                        System.out.println("\n-------|-------|-------");
-                        System.out.println("   " + tablero[1][0] + "   |   " + tablero[1][1] + "   |   " + tablero[1][2] + "   ");
-                        System.out.println("-------|-------|-------");
-                        System.out.println("   " + tablero[2][0] + "   |   " + tablero[2][1] + "   |   " + tablero[2][2] + "   ");
-
+                        imprimirTablero(tablero);
                     } else {
                         do {
                             System.out.print("\nTurno de " + jugador1 + ". ¿Que casilla quieres marcar? (fc) : ");
@@ -207,7 +187,6 @@ public class Main {
                                 posicion = sc.nextInt();
                                 if (posicion == 11 || posicion == 12 || posicion == 13 || posicion == 21 || posicion == 22 || posicion == 23 || posicion == 31 || posicion == 32 || posicion == 33) {
 
-                                    String texto = String.valueOf(posicion);
                                     fila = posicion/10 - 1;
                                     columna = posicion%10 - 1;
 
@@ -223,46 +202,62 @@ public class Main {
                                 }
                             } else {
                                 System.out.println("Error.Introduzca numeros validos.");
+                                sc.next();
                             }
+
                         } while (true);
 
-                        System.out.print("   " + tablero[0][0] + "   |   " + tablero[0][1] + "   |   " + tablero[0][2] + "   ");
-                        System.out.println("\n-------|-------|-------");
-                        System.out.println("   " + tablero[1][0] + "   |   " + tablero[1][1] + "   |   " + tablero[1][2] + "   ");
-                        System.out.println("-------|-------|-------");
-                        System.out.println("   " + tablero[2][0] + "   |   " + tablero[2][1] + "   |   " + tablero[2][2] + "   ");
+                        imprimirTablero(tablero);
                     }
-
-                    if ((tablero[0][0] == 'x' && tablero[0][1] == 'x' && tablero[0][2] == 'x') || (tablero[1][0] == 'x' && tablero[1][1] == 'x' && tablero[1][2] == 'x') || (tablero[2][0] == 'x' && tablero[2][1] == 'x' && tablero[2][2] == 'x') ||
-                            (tablero[0][0] == 'x' && tablero[1][0] == 'x' && tablero[2][0] == 'x') || (tablero[0][1] == 'x' && tablero[1][1] == 'x' && tablero[2][1] == 'x') || (tablero[0][2] == 'x' && tablero[1][2] == 'x' && tablero[2][2] == 'x') ||
-                            (tablero[0][0] == 'x' && tablero[1][1] == 'x' && tablero[2][2] == 'x') || (tablero[0][2] == 'x' && tablero[1][1] == 'x' && tablero[2][0] == 'x')) {
-
+                    if (haGanado(tablero, fichaJugador1)) {
                         ganador = true;
-                        System.out.print("Felicidades, " + jugador1 + " , has ganado.");
+                        System.out.println("\n¡Felicidades, " + jugador1 + "! Has ganado con las " + fichaJugador1 + ".");
                         break;
-
                     }
-
-                    if ((tablero[0][0] == 'o' && tablero[0][1] == 'o' && tablero[0][2] == 'o') || (tablero[1][0] == 'o' && tablero[1][1] == 'o' && tablero[1][2] == 'o') || (tablero[2][0] == 'o' && tablero[2][1] == 'o' && tablero[2][2] == 'o') ||
-                            (tablero[0][0] == 'o' && tablero[1][0] == 'o' && tablero[2][0] == 'o') || (tablero[0][1] == 'o' && tablero[1][1] == 'o' && tablero[2][1] == 'o') || (tablero[0][2] == 'o' && tablero[1][2] == 'o' && tablero[2][2] == 'o') ||
-                            (tablero[0][0] == 'o' && tablero[1][1] == 'o' && tablero[2][2] == 'o') || (tablero[0][2] == 'o' && tablero[1][1] == 'o' && tablero[2][0] == 'o')) {
-
+                    if (haGanado(tablero, fichaJugador2)) {
                         ganador = true;
-                        System.out.print("Felicidades, " + jugador2 + " , has ganado.");
+                        System.out.println("\n¡Felicidades, " + jugador2 + "! Has ganado con las " + fichaJugador2 + ".");
                         break;
-
                     }
-
-
                 }
-
                 tablero = new char[][] {
                         {' ', ' ', ' '},
                         {' ', ' ', ' '},
                         {' ', ' ', ' '}
                 };
+                if (!ganador) {
+                    System.out.print("Nadie ha ganado, empezando de nuevo.");
+                    for (int i = 0; i < 5 ; i++) {
+                        System.out.print("...");
+                        Thread.sleep(1000);
 
+                    }
+                }
             }
         }
     }
+
+    static void imprimirTablero (char[][] tablero) {
+        System.out.print("   " + tablero[0][0] + "   |   " + tablero[0][1] + "   |   " + tablero[0][2] + "   ");
+        System.out.println("\n-------|-------|-------");
+        System.out.println("   " + tablero[1][0] + "   |   " + tablero[1][1] + "   |   " + tablero[1][2] + "   ");
+        System.out.println("-------|-------|-------");
+        System.out.println("   " + tablero[2][0] + "   |   " + tablero[2][1] + "   |   " + tablero[2][2] + "   ");
+    }
+
+
+    static boolean haGanado(char[][]tablero, char fichaJugador) {
+        return (tablero[0][0] == fichaJugador && tablero[0][1] == fichaJugador && tablero[0][2] == fichaJugador) ||
+                (tablero[1][0] == fichaJugador && tablero[1][1] == fichaJugador && tablero[1][2] == fichaJugador) ||
+                (tablero[2][0] == fichaJugador && tablero[2][1] == fichaJugador && tablero[2][2] == fichaJugador) ||
+                (tablero[0][0] == fichaJugador && tablero[1][0] == fichaJugador && tablero[2][0] == fichaJugador) ||
+                (tablero[0][1] == fichaJugador && tablero[1][1] == fichaJugador && tablero[2][1] == fichaJugador) ||
+                (tablero[0][2] == fichaJugador && tablero[1][2] == fichaJugador && tablero[2][2] == fichaJugador) ||
+                (tablero[0][0] == fichaJugador && tablero[1][1] == fichaJugador && tablero[2][2] == fichaJugador) ||
+                (tablero[0][2] == fichaJugador && tablero[1][1] == fichaJugador && tablero[2][0] == fichaJugador);
+    }
+
+
+
 }
+
