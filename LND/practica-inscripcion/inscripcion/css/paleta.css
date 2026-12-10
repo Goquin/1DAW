@@ -1,0 +1,51 @@
+/* =========================================================================
+   PALETA DE COLORES · Práctica «Inscripción» · LMSGI 1.º DAW
+   -------------------------------------------------------------------------
+   Este archivo te lo damos hecho. Enlázalo en tu HTML ANTES de tu hoja
+   estilos.css y usa SIEMPRE estas variables: no escribas colores a mano.
+   ========================================================================= */
+
+:root {
+  /* El navegador adapta sus controles nativos (casillas, botones de opción,
+     desplegables, calendario, barras de desplazamiento) al tema claro y al oscuro */
+  color-scheme: light dark;
+
+  /* ---------- TEMA CLARO ---------- */
+  --color-fondo:               #fafafa;  /* fondo de la página */
+  --color-superficie:          #ffffff;  /* cabecera, pie y tarjeta del formulario */
+  --color-superficie-alterna:  #f4f4f5;  /* fondo al pasar el ratón */
+  --color-texto:               #18181b;  /* texto principal */
+  --color-texto-suave:         #52525b;  /* textos secundarios, ayudas */
+  --color-borde:               #e4e4e7;  /* líneas de separación */
+  --color-borde-campo:         #d4d4d8;  /* borde de los campos, opciones y botones */
+  --color-campo:               #ffffff;  /* fondo de los campos y opciones */
+  --color-primario:            #047857;  /* marca: botón principal, enlaces */
+  --color-primario-hover:      #065f46;  /* primario al pasar el ratón */
+  --color-primario-suave:      #ecfdf5;  /* fondo del enlace de la página actual */
+  --color-sobre-primario:      #ffffff;  /* texto encima del color primario */
+
+  /* ---------- DISEÑO ---------- */
+  --radio: 1rem;                       /* tarjetas                         */
+  --radio-pequeno: 0.625rem;           /* campos, botones y enlaces        */
+  --sombra: 0 1px 2px rgb(24 24 27 / 0.06), 0 0.75rem 2rem rgb(24 24 27 / 0.08);
+}
+
+/* ---------- TEMA OSCURO ----------
+   Estos son los valores del tema oscuro. NO están activos: tendrás que
+   crear tú la consulta adecuada en estilos.css y dar estos valores a las
+   mismas variables.
+
+  --color-fondo: #09090b;
+  --color-superficie: #18181b;
+  --color-superficie-alterna: #27272a;
+  --color-texto: #e4e4e7;
+  --color-texto-suave: #a1a1aa;
+  --color-borde: #27272a;
+  --color-borde-campo: #3f3f46;
+  --color-campo: #27272a;
+  --color-primario: #34d399;
+  --color-primario-hover: #6ee7b7;
+  --color-primario-suave: #022c22;
+  --color-sobre-primario: #09090b;
+  --sombra: 0 1px 2px rgb(0 0 0 / 0.4), 0 0.75rem 2rem rgb(0 0 0 / 0.45);
+*/

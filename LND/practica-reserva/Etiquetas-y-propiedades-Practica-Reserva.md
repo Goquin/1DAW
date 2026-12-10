@@ -1,0 +1,79 @@
+# Práctica «Reserva» · Etiquetas HTML y propiedades CSS utilizadas
+
+## Etiquetas HTML (26)
+
+1. `a`
+2. `body`
+3. `button`
+4. `div`
+5. `fieldset`
+6. `footer`
+7. `form`
+8. `h1`
+9. `head`
+10. `header`
+11. `html`
+12. `input`
+13. `label`
+14. `legend`
+15. `li`
+16. `link`
+17. `main`
+18. `meta`
+19. `nav`
+20. `option`
+21. `p`
+22. `select`
+23. `span`
+24. `textarea`
+25. `title`
+26. `ul`
+
+## Propiedades CSS (46)
+
+1. `accent-color`
+2. `align-items`
+3. `background-color`
+4. `border`
+5. `border-bottom`
+6. `border-color`
+7. `border-radius`
+8. `border-top`
+9. `box-shadow`
+10. `box-sizing`
+11. `color`
+12. `color-scheme`
+13. `cursor`
+14. `display`
+15. `flex`
+16. `flex-direction`
+17. `flex-shrink`
+18. `font`
+19. `font-family`
+20. `font-size`
+21. `font-weight`
+22. `gap`
+23. `grid-column`
+24. `grid-template-columns`
+25. `height`
+26. `justify-content`
+27. `letter-spacing`
+28. `line-height`
+29. `list-style`
+30. `margin`
+31. `margin-bottom`
+32. `margin-inline`
+33. `max-width`
+34. `min-height`
+35. `order`
+36. `outline`
+37. `outline-offset`
+38. `padding`
+39. `padding-block`
+40. `place-items`
+41. `resize`
+42. `text-align`
+43. `text-decoration`
+44. `text-transform`
+45. `transition`
+46. `width`

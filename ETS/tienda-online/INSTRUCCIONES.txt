@@ -1,0 +1,61 @@
+git clone https://github.com/aluis-damdawlab/2026-2027-daw-midterm-01.git
+
+
+git switch -c gomezquintino_juan    
+
+
+
+git add .      
+
+
+
+git commit -am "Commit inicial examen ets daw" 
+
+
+
+git status    
+
+
+
+
+git commit -am "en la linea 19, cambiar int por double, para calcular correctamente el total"
+
+
+
+git commit -am "linea 34, para que se guarde el mas caro cambiar signo < por > en la codicion del if"
+
+
+git commit -am "linea 49, añadir un = detras de > para que 50 se incluya"
+
+
+git commit -am "linea 61, cambiar int = 1 por int =  0, para asi recorrer todo el array desde el principio"
+
+
+
+
+git commit -am "linea 76, cambiar tipo de variable int por double"
+
+
+git commit -am "Modificación de incidencias y creación de Instrucciones"
+
+
+Se me ha olvidado hacer el add, por lo que:
+
+
+git add .
+
+
+git commit -am "Ahora si, Instrucciones"
+
+
+git push -u origin gomezquintino_juan     
+
+
+
+Se me ha olvidado guardar el archivo de texto, por lo que tengo que volver a hacer el commit y volver a subirlo.
+
+
+
+git commit -am "Archivo INSTRUCCIONES actualizado"
+
+git push -u origin gomezquintino_juan  
