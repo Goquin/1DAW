@@ -1,0 +1,443 @@
+/* =========================================================================
+   1. BASE
+   ========================================================================= */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Inter", system-ui, sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+    color: var(--color-texto);
+    background-color: var(--color-fondo);
+}
+
+h1 {
+    margin: 0 0 0.75rem;
+    font-size: clamp(2rem, 1.5rem + 2.5vw, 3rem);
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+}
+
+a {
+    color: var(--color-primario);
+}
+
+/* Foco al navegar con el teclado */
+:focus-visible {
+    outline: 3px solid var(--color-primario);
+    outline-offset: 2px;
+}
+
+/* Contenedor reutilizable (cabecera, principal y pie) */
+.contenedor {
+    width: min(100% - 2.5rem, 70rem);
+    margin-inline: auto;
+}
+
+
+/* =========================================================================
+   2. CABECERA
+   ========================================================================= */
+
+.cabecera_decoracion {
+    background-color: var(--color-superficie);
+    border-bottom: 1px solid var(--color-borde);
+}
+
+.cabecera_posicion {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    padding: 1rem 0;
+}
+
+/* Logotipo */
+.logotipo_posicion {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.logotipo_decoracion {
+    color: var(--color-texto);
+    text-decoration: none;
+}
+
+.logo_monograma {
+    width: 2.75rem;
+    height: 2.75rem;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background-color: var(--color-primario);
+    color: var(--color-sobre-primario);
+    font-weight: 700;
+}
+
+.logo_texto {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.25;
+}
+
+.logo_nombre {
+    font-size: 1.125rem;
+    font-weight: 700;
+}
+
+.logo_profesion {
+    font-size: 0.875rem;
+    color: var(--color-texto-suave);
+}
+
+/* Menú */
+.navegacion_lista {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.navegacion_posicion {
+    display: block;
+    padding: 0.6rem 0.875rem;
+}
+
+.navegacion_decoracion {
+    border-radius: var(--radio-pequeno);
+    color: var(--color-texto);
+    font-weight: 500;
+    text-decoration: none;
+}
+
+/* Página actual: más específico que el :hover para no perder el resalte */
+.navegacion_lista .navegacion_decoracion[aria-current="page"] {
+    background-color: var(--color-primario-suave);
+    color: var(--color-primario);
+    font-weight: 600;
+}
+
+
+/* =========================================================================
+   3. ZONA PRINCIPAL Y PRESENTACIÓN
+   ========================================================================= */
+
+main {
+    padding: 2.5rem 0 3.5rem;
+}
+
+.antetitulo {
+    margin: 0 0 0.5rem;
+    font-size: 0.875rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--color-primario);
+}
+
+.introduccion {
+    max-width: 38rem;
+    margin: 0 0 2rem;
+    font-size: 1.125rem;
+    color: var(--color-texto-suave);
+}
+
+
+/* =========================================================================
+   4. FORMULARIO
+   ========================================================================= */
+
+/* La tarjeta */
+.formulario_posicion {
+    padding: 1.5rem;
+}
+
+.formulario_decoracion {
+    border: 1px solid var(--color-borde);
+    border-radius: var(--radio);
+    background-color: var(--color-superficie);
+    box-shadow: var(--sombra);
+}
+
+/* Grupo de campos */
+.campos_posicion {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+}
+
+/* Cada campo: etiqueta arriba, control debajo */
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+.campo label {
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+
+.campo_asterisco {
+    color: var(--color-primario);
+}
+
+/* Los controles heredan toda la tipografía */
+input,
+select,
+textarea,
+button {
+    font: inherit;
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+    width: 100%;
+    padding: 0.75rem 0.875rem;
+    border: 1px solid var(--color-borde-campo);
+    border-radius: var(--radio-pequeno);
+    background-color: var(--color-campo);
+    color: var(--color-texto);
+}
+
+.campo textarea {
+    min-height: 9rem;
+    resize: vertical;
+}
+
+.campo input::placeholder,
+.campo textarea::placeholder {
+    color: var(--color-texto-suave);
+    opacity: 1;
+}
+
+.campo input:focus,
+.campo select:focus,
+.campo textarea:focus {
+    border-color: var(--color-primario);
+}
+
+/* Casilla de privacidad */
+.campo_check {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    font-size: 0.95rem;
+}
+
+.campo_check input {
+    width: 1.25rem;
+    height: 1.25rem;
+    margin: 0.15rem 0 0;
+    flex-shrink: 0;
+    accent-color: var(--color-primario);
+}
+
+/* Nota */
+.nota {
+    margin: 1.25rem 0;
+    font-size: 0.875rem;
+    color: var(--color-texto-suave);
+}
+
+/* Botones */
+.botones_posicion {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.boton {
+    padding: 0.8rem 1.5rem;
+    border: 2px solid transparent;
+    border-radius: var(--radio-pequeno);
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.boton_enviar {
+    background-color: var(--color-primario);
+    border-color: var(--color-primario);
+    color: var(--color-sobre-primario);
+}
+
+.boton_cancelar {
+    background-color: transparent;
+    border-color: var(--color-borde-campo);
+    color: var(--color-texto);
+}
+
+
+/* =========================================================================
+   5. PIE
+   ========================================================================= */
+
+.pie_decoracion {
+    padding: 2rem 0;
+    border-top: 1px solid var(--color-borde);
+    background-color: var(--color-superficie);
+}
+
+.pie_posicion {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    text-align: center;
+}
+
+.redes_lista {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    width: 100%;
+    max-width: 20rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.redes_enlace {
+    display: block;
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--color-borde-campo);
+    border-radius: 999px;
+    color: var(--color-texto);
+    font-size: 0.9rem;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.copy {
+    margin: 0;
+    font-size: 0.875rem;
+    color: var(--color-texto-suave);
+}
+
+
+/* =========================================================================
+   6. ESCRITORIO (desde 64rem): solo lo que cambia
+   ========================================================================= */
+
+@media (min-width: 64rem) {
+
+    .cabecera_posicion {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .navegacion_lista {
+        flex-direction: row;
+    }
+
+    main {
+        padding: 4rem 0 5rem;
+    }
+
+    .presentacion,
+    .formulario_posicion {
+        max-width: 52rem;
+        margin-inline: auto;
+    }
+
+    .presentacion {
+        text-align: center;
+    }
+
+    .introduccion {
+        margin-inline: auto;
+    }
+
+    .formulario_posicion {
+        padding: 2.5rem;
+    }
+
+    .campos_posicion {
+        grid-template-columns: 1fr 1fr;
+        gap: 1.5rem;
+    }
+
+    .campo_ancho {
+        grid-column: 1 / -1;
+    }
+
+    .botones_posicion {
+        flex-direction: row;
+        justify-content: flex-end;
+    }
+
+    .pie_posicion {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .redes_lista {
+        flex-direction: row;
+        width: auto;
+        max-width: none;
+        order: 1;
+    }
+}
+
+
+/* =========================================================================
+   7. TEMA OSCURO
+   ========================================================================= */
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --color-fondo: #020617;
+        --color-superficie: #0f172a;
+        --color-superficie-alterna: #1e293b;
+        --color-texto: #e2e8f0;
+        --color-texto-suave: #94a3b8;
+        --color-borde: #1e293b;
+        --color-borde-campo: #334155;
+        --color-campo: #1e293b;
+        --color-primario: #818cf8;
+        --color-primario-hover: #a5b4fc;
+        --color-primario-suave: #1e1b4b;
+        --color-sobre-primario: #0f172a;
+        --sombra: 0 1px 2px rgb(0 0 0 / 0.4), 0 0.75rem 2rem rgb(0 0 0 / 0.45);
+    }
+}
+
+
+/* =========================================================================
+   8. INTERACCIÓN
+   ========================================================================= */
+
+/* Solo con ratón (puede pasar por encima y es preciso) */
+@media (hover: hover) and (pointer: fine) {
+
+    .navegacion_decoracion:hover,
+    .boton_cancelar:hover,
+    .redes_enlace:hover {
+        background-color: var(--color-superficie-alterna);
+    }
+
+    .boton_enviar:hover {
+        background-color: var(--color-primario-hover);
+        border-color: var(--color-primario-hover);
+    }
+}
+
+/* Animación solo si el usuario no ha pedido reducir el movimiento */
+@media (prefers-reduced-motion: no-preference) {
+
+    .navegacion_decoracion,
+    .boton,
+    .redes_enlace {
+        transition: background-color 0.2s ease-in-out, border-color 0.2s ease-in-out;
+    }
+}

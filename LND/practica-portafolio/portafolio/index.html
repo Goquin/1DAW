@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto · Juan Gomez, diseñador web</title>
+    <!-- Tipografía Inter (pesos 400, 500, 600 y 700) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Primero la paleta (define las variables) y después mis estilos (las usan) -->
+    <link rel="stylesheet" href="css/paleta.css">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <header class="cabecera_decoracion">
+        <div class="cabecera_posicion contenedor">
+            <a href="index.html" class="logotipo_decoracion logotipo_posicion">
+                <span class="logo_monograma" aria-hidden="true">JG</span>
+                <span class="logo_texto">
+                    <span class="logo_nombre">Juan Gomez</span>
+                    <span class="logo_profesion">Diseñador web</span>
+                </span>
+            </a>
+            <nav aria-label="Principal">
+                <ul class="navegacion_lista">
+                    <li><a href="#" class="navegacion_decoracion navegacion_posicion">Inicio</a></li>
+                    <li><a href="#" class="navegacion_decoracion navegacion_posicion">Proyectos</a></li>
+                    <li><a href="#" class="navegacion_decoracion navegacion_posicion">Sobre mí</a></li>
+                    <li><a href="index.html" class="navegacion_decoracion navegacion_posicion" aria-current="page">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="contenedor">
+            <section class="presentacion">
+                <p class="antetitulo">Contacto</p>
+                <h1>Hablemos de tu proyecto</h1>
+                <p class="introduccion">¿Tienes una idea, una propuesta de colaboración o una oferta de trabajo? Rellena el formulario y te responderé en menos de 48 horas.</p>
+            </section>
+
+            <form action="#" method="post" class="formulario_posicion formulario_decoracion">
+                <div class="campos_posicion">
+                    <div class="campo">
+                        <label for="nombre">Nombre <span class="campo_asterisco" aria-hidden="true">*</span></label>
+                        <input type="text" name="nombre" id="nombre" placeholder="Tu nombre" autocomplete="given-name" required>
+                    </div>
+                    <div class="campo">
+                        <label for="apellidos">Apellidos</label>
+                        <input type="text" name="apellidos" id="apellidos" placeholder="Tus apellidos" autocomplete="family-name">
+                    </div>
+                    <div class="campo">
+                        <label for="correo">Correo electrónico <span class="campo_asterisco" aria-hidden="true">*</span></label>
+                        <input type="email" name="correo" id="correo" placeholder="nombre@ejemplo.com" autocomplete="email" required>
+                    </div>
+                    <div class="campo">
+                        <label for="telefono">Teléfono</label>
+                        <input type="tel" name="telefono" id="telefono" placeholder="600 000 000" autocomplete="tel">
+                    </div>
+                    <div class="campo campo_ancho">
+                        <label for="motivo">Motivo del contacto <span class="campo_asterisco" aria-hidden="true">*</span></label>
+                        <select name="motivo" id="motivo" required>
+                            <option value="">Elige una opción</option>
+                            <option value="proyecto">Encargo de un proyecto web</option>
+                            <option value="colaboracion">Propuesta de colaboración</option>
+                            <option value="empleo">Oferta de empleo</option>
+                            <option value="otro">Otro motivo</option>
+                        </select>
+                    </div>
+                    <div class="campo campo_ancho">
+                        <label for="mensaje">Mensaje <span class="campo_asterisco" aria-hidden="true">*</span></label>
+                        <textarea name="mensaje" id="mensaje" rows="6" placeholder="Cuéntame en qué puedo ayudarte" required></textarea>
+                    </div>
+                    <div class="campo_check campo_ancho">
+                        <input type="checkbox" name="privacidad" id="privacidad" required>
+                        <label for="privacidad">He leído y acepto la <a href="#">política de privacidad</a>.</label>
+                    </div>
+                </div>
+                <p class="nota">Los campos marcados con * son obligatorios.</p>
+                <div class="botones_posicion">
+                    <button type="reset" class="boton boton_cancelar">Cancelar</button>
+                    <button type="submit" class="boton boton_enviar">Enviar mensaje</button>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <footer class="pie_decoracion">
+        <div class="pie_posicion contenedor">
+            <ul class="redes_lista" aria-label="Redes sociales">
+                <li><a href="#" class="redes_enlace">GitHub</a></li>
+                <li><a href="#" class="redes_enlace">LinkedIn</a></li>
+                <li><a href="#" class="redes_enlace">Instagram</a></li>
+                <li><a href="#" class="redes_enlace">Correo</a></li>
+            </ul>
+            <p class="copy">© 2026 Juan Gomez · Proyecto ficticio de LMSGI</p>
+        </div>
+    </footer>
+</body>
+</html>
